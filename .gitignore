@@ -1,8 +1,7 @@
-.venv/
+﻿.venv/
 __pycache__/
 *.pyc
 outputs/*
-models/*
 !outputs/.gitkeep
 !models/.gitkeep
 
@@ -17,4 +16,3 @@ __pycache__/
 data/*.csv
 
 # Model files (large files)
-models/*.joblib
